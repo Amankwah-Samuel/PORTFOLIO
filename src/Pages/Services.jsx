@@ -16,6 +16,8 @@ import {
   SiMongodb,
   SiExpress,
   SiFirebase,
+  SiNextdotjs,
+  SiSupabase,
 } from "react-icons/si";
 import Reveal from "../Components/Reveal";
 import "../Styles/Services.css";
@@ -25,6 +27,7 @@ const groups = [
     title: "Frontend",
     items: [
       { icon: <FaReact />, name: "React" },
+      { icon: <SiNextdotjs />, name: "Next.js" },
       { icon: <FaJsSquare />, name: "JavaScript" },
       { icon: <FaHtml5 />, name: "HTML" },
       { icon: <FaCss3Alt />, name: "CSS" },
@@ -46,6 +49,7 @@ const groups = [
       { icon: <SiMysql />, name: "MySQL" },
       { icon: <SiPostgresql />, name: "PostgreSQL" },
       { icon: <SiFirebase />, name: "Firebase" },
+      { icon: <SiSupabase />, name: "Supabase" },
     ],
   },
   {
