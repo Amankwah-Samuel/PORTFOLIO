@@ -22,6 +22,14 @@ const projects = [
     live: "https://girlshood.vercel.app/",
     github: "https://github.com/Amankwah-Samuel/fashionShop",
   },
+  {
+    title: "New Levels Technologies",
+    category: "Business website",
+    description:
+      "A website for a security systems company in Accra that installs and maintains CCTV, electric fencing, access control, alarms and car tracking, with a quote request page for customers.",
+    live: "https://www.newlevelstechnologies.com/",
+    github: "https://github.com/Best-Tech-Company/new-levels-tech",
+  },
 ];
 
 const Projects = () => {
